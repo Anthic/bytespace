@@ -42,4 +42,3 @@ next-env.d.ts
 #extra file
 .workflow/shots/build/
 .workflow/shots/ref/
-config.bat
